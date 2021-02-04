@@ -37,9 +37,8 @@ This Property is useful for Setup Styling of tags as follows :
                                                     CircleWidth="10">
                                 <customcontrol:CustomBarStepper.LabelStyle>
                                    <Style TargetType="Label">
-                                            <Setter Property="FontSize" Value="{StaticResource SmallFontSize}" />
-                                            <Setter Property="FontFamily" Value="{Static utils:AppConstants.PoppinsLightFontFamiy}" />
-                                            <Setter Property="TextColor" Value="{StaticResource DarkGrayColor}" />
+                                            <Setter Property="FontSize" Value="20" />
+                                            <Setter Property="TextColor" Value="Black" />
                                         </Style>
                                 </customcontrol:CustomBarStepper.LabelStyle>
                             </customcontrol:CustomBarStepper>
