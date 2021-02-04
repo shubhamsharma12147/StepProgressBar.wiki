@@ -28,3 +28,37 @@ This property is use for add tag just below there associated steps. This feature
 This property is user for set width of strip. Default value is 2D.
 
 ### LabelStyle
+This Property is useful for Setup Styling of tags as follows :
+```xaml
+                        <customcontrol:CustomBarStepper Steps="{Binding TotalSteps}" CurrentStep="{Binding Current_Step}" TagsSource="{Binding TagList}"
+                                                    StripWidth="3" 
+                                                            SelectedStapsColor="Black"
+                                                            StepsColor="Gray"
+                                                    CircleWidth="10">
+                                <customcontrol:CustomBarStepper.LabelStyle>
+                                   <Style TargetType="Label">
+                                            <Setter Property="FontSize" Value="{StaticResource SmallFontSize}" />
+                                            <Setter Property="FontFamily" Value="{Static utils:AppConstants.PoppinsLightFontFamiy}" />
+                                            <Setter Property="TextColor" Value="{StaticResource DarkGrayColor}" />
+                                        </Style>
+                                </customcontrol:CustomBarStepper.LabelStyle>
+                            </customcontrol:CustomBarStepper>
+```
+
+### ImageStyle
+This Property is useful for Setup Styling of image as follows :
+```xaml
+<customcontrol:StepProgressBar SelectedImageSourceCollection="{Binding SelectedImageList}" 
+             ImageSourceCollection="{Binding UnSelectedImageList}" CurrentStep="3"                 
+             HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand">
+            <customcontrol:StepProgressBar.ImageStyle>
+                <Style TargetType="Image">
+                    <Setter Property="HeightRequest" Value="40" />
+                    <Setter Property="WidthRequest" Value="40" />
+                </Style>
+            </customcontrol:StepProgressBar.ImageStyle>
+        </customcontrol:StepProgressBar>
+```
+
+### SelectedImageSourceCollection
+
