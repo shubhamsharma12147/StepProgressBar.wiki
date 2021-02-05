@@ -60,4 +60,12 @@ This Property is useful for Setup Styling of image as follows :
 ```
 
 ### SelectedImageSourceCollection
+This property is use for setting image collection which have to show on steps which are come in selection criteria.
+
+### ImageSourceCollection
+This property is use for setting image collection which have to show on steps which are not come in selection criteria.
+
+
+
+
 
